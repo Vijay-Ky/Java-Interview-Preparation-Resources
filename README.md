@@ -4,21 +4,24 @@
 [![GitHub Forks](https://img.shields.io/github/forks/Vijay-Ky/Java-Interview-Preparation-Resources?style=flat-square&logo=github)](https://github.com/Vijay-Ky/Java-Interview-Preparation-Resources/network/members)
 [![Java](https://img.shields.io/badge/Java-Core%20%7C%20Java%2021%20%7C%20Spring%20Boot%203-orange?style=flat-square&logo=openjdk)](./Java-21-and-Spring-Boot-3-Cheat-Sheet.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
-[![Resources](https://img.shields.io/badge/Resources-30%20Guides%20%26%20PDFs-blue?style=flat-square)](#repository-contents)
+[![Resources](https://img.shields.io/badge/Resources-33%20Guides%20%26%20PDFs-blue?style=flat-square)](#repository-contents)
 
-> A curated collection of **Java 21 & Spring Boot 3 cheat sheets, 25+ PDFs, eBooks, coding problem guides, and Core Java interview Q&A resources** for freshers, college placements, and experienced Java software engineers.
+> A curated collection of **Java 21 & Spring Boot 3 cheat sheets, concurrency & collections deep dives, backend system design Q&A, 25+ PDFs, eBooks, coding problem guides, and Core Java interview resources** for freshers, college placements, and experienced Java software engineers.
 
 ---
 
-## ⚡ Featured Modern Guide
+## ⚡ Featured Modern Guides
 
 - **[Java 21 & Spring Boot 3 Interview Cheat Sheet](./Java-21-and-Spring-Boot-3-Cheat-Sheet.md)** — Searchable Markdown guide covering **Virtual Threads (Project Loom)**, **Records**, **Sealed Classes**, **Pattern Matching**, **Sequenced Collections**, **Spring Boot 3**, **Spring Data JPA (N+1 & Transactions)**, **Spring Security 6**, and **Microservices Resilience Patterns**.
+- **[Java Collections & Streams Guide](./Java-Collections-and-Streams-Guide.md)** — Deep dive into `HashMap` internals (Java 8+ red-black treeification), `ConcurrentHashMap`, `ArrayList` vs `LinkedList`, `Comparable` vs `Comparator`, Fail-Fast vs Fail-Safe iterators, **Stream API** (`map` vs `flatMap`, `Collectors.groupingBy`, parallel stream pitfalls), and `Optional` best practices with code examples and Q&A.
+- **[Java Multithreading & Concurrency Guide](./Java-Multithreading-and-Concurrency-Guide.md)** — Comprehensive guide to Thread lifecycle, `ExecutorService` & thread pools, `CompletableFuture` (`supplyAsync`, `thenCompose`, `exceptionally`), `synchronized` vs `ReentrantLock`, `volatile` & Happens-Before, Deadlock prevention, `ThreadLocal` leaks, `CountDownLatch` vs `CyclicBarrier` vs `Semaphore`, and **Virtual Threads**.
+- **[Java System Design & Architecture Q&A](./Java-System-Design-and-Architecture-QA.md)** — Backend system design for Java/Spring engineers covering **Caching strategies** (Redis, Cache-Aside, Write-Through), **Rate Limiting** (Token Bucket, Sliding Window), **Kafka & Event-Driven Architecture**, **Database Indexing & Sharding**, **API Gateway**, **Distributed Tracing**, and **High Availability** patterns.
 
 ---
 
 ## 📖 Overview
 
-Preparing for a Java developer interview requires mastering fundamentals, writing clean code under time pressure, and understanding enterprise backend frameworks. This repository brings together **30+ study resources**—ranging from modern Java 21 / Spring Boot 3 cheat sheets and beginner-friendly Core Java tutorials to deep-dive coding interview books, output-based Java programs, and Spring/Hibernate/Microservices interview guides.
+Preparing for a Java developer interview requires mastering fundamentals, writing clean code under time pressure, and understanding enterprise backend frameworks. This repository brings together **30+ study resources**—ranging from modern Java 21 / Spring Boot 3 cheat sheets, concurrency, collections, and system design guides to deep-dive coding interview books, output-based Java programs, and Spring/Hibernate/Microservices interview PDFs.
 
 ---
 
@@ -27,8 +30,8 @@ Preparing for a Java developer interview requires mastering fundamentals, writin
 - **Modern Java (17 / 21 LTS):** Virtual Threads, Records, Sealed Classes, Pattern Matching (`instanceof`, `switch`, record patterns), Sequenced Collections, and Text Blocks.
 - **Core Java & JVM Internals:** JDK, JRE, JVM architecture, Heap vs. Stack memory, OOP principles, wrapper classes, access modifiers, constructors, and type casting.
 - **Strings & Exception Handling:** `String`, `StringBuilder`, `StringBuffer`, checked vs. unchecked exceptions, and best practices.
-- **Collections, Generics & Concurrency:** Collection framework internals, multithreading, synchronization, and Java programming idioms.
-- **Enterprise Java, Spring Boot 3 & Microservices:** Spring Boot 3, Jakarta EE, Spring Data JPA, Hibernate, Spring Security 6, Microservices, Resilience4j, Saga/Outbox patterns, JSP, Maven, Git, and AWS / Cloud Computing.
+- **Collections, Streams & Concurrency:** `HashMap` / `ConcurrentHashMap` internals, Stream API, `CompletableFuture`, `ExecutorService`, locks, `volatile`, `ThreadLocal`, and Virtual Threads.
+- **Enterprise Java, Spring Boot 3 & System Design:** Spring Boot 3, Jakarta EE, Spring Data JPA, Hibernate, Spring Security 6, Redis caching, rate limiting, Kafka, sharding, API Gateway, OpenTelemetry, Resilience4j, Saga/Outbox patterns, JSP, Maven, Git, and AWS / Cloud Computing.
 - **Data Structures, Algorithms & Coding Interviews:** Algorithm problem-solving, classic coding interview patterns, and 100+ Java programs with expected output.
 - **Behavioral & Non-Technical Prep:** Smart questions to ask interviewers, HR tips, and presentation-ready revision notes.
 
@@ -36,10 +39,13 @@ Preparing for a Java developer interview requires mastering fundamentals, writin
 
 ## 📂 Repository Contents
 
-### 1. Modern Java & Spring Boot 3 (Searchable Markdown)
+### 1. Modern Java, Concurrency & System Design (Searchable Markdown)
 | Resource | Format | Link |
 | :--- | :---: | :--- |
 | Java 21 & Spring Boot 3 Interview Cheat Sheet (Virtual Threads, Records, Sealed Classes, Pattern Matching, Sequenced Collections, Microservices Q&A) | Markdown | [Read Guide](Java-21-and-Spring-Boot-3-Cheat-Sheet.md) |
+| Java Collections & Streams Guide (`HashMap` treeification, `ConcurrentHashMap`, Iterators, Stream API, `Optional` Q&A) | Markdown | [Read Guide](Java-Collections-and-Streams-Guide.md) |
+| Java Multithreading & Concurrency Guide (Thread Pools, `CompletableFuture`, Locks, `volatile`, Deadlocks, `ThreadLocal`, Virtual Threads) | Markdown | [Read Guide](Java-Multithreading-and-Concurrency-Guide.md) |
+| Java System Design & Architecture Q&A (Redis Caching, Rate Limiting, Kafka, DB Indexing & Sharding, API Gateway, Tracing, HA) | Markdown | [Read Guide](Java-System-Design-and-Architecture-QA.md) |
 
 ### 2. Core Java & Concept Interview Q&A
 | Resource | Format | Link |
@@ -104,10 +110,10 @@ cd Java-Interview-Preparation-Resources
 ```
 
 ### Recommended Preparation Roadmap
-1. **Build Your Core Foundation:** Start with `Java-Interview-Questions-freshers-download-1.pdf` through `4.pdf` and `Java Interview Questions for Presentation.txt`.
+1. **Build Your Core Foundation:** Start with `Java-Interview-Questions-freshers-download-1.pdf` through `4.pdf`, `Java Interview Questions for Presentation.txt`, and the [Java Collections & Streams Guide](./Java-Collections-and-Streams-Guide.md).
 2. **Practice Output & Coding Programs:** Work through `100+ Java Programs with Output` and `Top 20 Java Interview Programs and Answers`.
-3. **Master DSA & Problem Solving:** Tackle `Coding Interview in Java`, `Java Programming Interviews Exposed`, and `Elements of Programming Interviews in Java`.
-4. **Upgrade to Modern Java 21 & Spring Boot 3:** Study the [Java 21 & Spring Boot 3 Interview Cheat Sheet](./Java-21-and-Spring-Boot-3-Cheat-Sheet.md) alongside `Top 1000 Java Interview Questions`.
+3. **Master DSA, Concurrency & Problem Solving:** Tackle `Coding Interview in Java`, `Java Programming Interviews Exposed`, `Elements of Programming Interviews in Java`, and the [Java Multithreading & Concurrency Guide](./Java-Multithreading-and-Concurrency-Guide.md).
+4. **Upgrade to Modern Java 21, Spring Boot 3 & System Design:** Study the [Java 21 & Spring Boot 3 Interview Cheat Sheet](./Java-21-and-Spring-Boot-3-Cheat-Sheet.md) and [Java System Design & Architecture Q&A](./Java-System-Design-and-Architecture-QA.md) alongside `Top 1000 Java Interview Questions`.
 5. **Ace the Final Round:** Use `301 Best Questions to Ask on Your Interview` to prepare thoughtful questions for hiring managers.
 
 ---
@@ -126,4 +132,4 @@ This repository is licensed under the **[MIT License](./LICENSE)**.
 
 ---
 
-**Keywords:** `Java Interview Questions` · `Java 21` · `Virtual Threads` · `Spring Boot 3` · `Core Java` · `Java Programming` · `Coding Interview` · `Data Structures and Algorithms` · `Hibernate` · `Microservices` · `Java Freshers` · `Technical Interview Preparation`
+**Keywords:** `Java Interview Questions` · `Java 21` · `Virtual Threads` · `Spring Boot 3` · `Java Collections` · `Java Streams` · `Java Multithreading` · `CompletableFuture` · `Java System Design` · `Microservices` · `Core Java` · `Coding Interview` · `Data Structures and Algorithms` · `Hibernate` · `Technical Interview Preparation`
