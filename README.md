@@ -19,6 +19,15 @@
 
 ---
 
+## 🧭 Recommended Learning Path
+
+1. **Core Java & Modern Java 21:** Start with [Java 21 & Spring Boot 3 Cheat Sheet](./Java-21-and-Spring-Boot-3-Cheat-Sheet.md) and [java-engineering-playbook](https://github.com/Vijay-Ky/java-engineering-playbook).
+2. **Collections & Concurrency:** Master [Java Collections & Streams](./Java-Collections-and-Streams-Guide.md) and [Java Multithreading & Concurrency](./Java-Multithreading-and-Concurrency-Guide.md).
+3. **DSA & Coding Rounds:** Practice patterns in [DSA-Patterns-Java](https://github.com/Vijay-Ky/DSA-Patterns-Java).
+4. **System Design & Microservices:** Deep-dive into [Java System Design Q&A](./Java-System-Design-and-Architecture-QA.md), [Spring-Boot-Microservices-Playbook](https://github.com/Vijay-Ky/Spring-Boot-Microservices-Playbook), and [System-Design-Interview-Playbook](https://github.com/Vijay-Ky/System-Design-Interview-Playbook).
+
+---
+
 ## 📖 Overview
 
 Preparing for a Java developer interview requires mastering fundamentals, writing clean code under time pressure, and understanding enterprise backend frameworks. This repository brings together **30+ study resources**—ranging from modern Java 21 / Spring Boot 3 cheat sheets, concurrency, collections, and system design guides to deep-dive coding interview books, output-based Java programs, and Spring/Hibernate/Microservices interview PDFs.
