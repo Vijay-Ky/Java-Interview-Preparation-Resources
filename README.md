@@ -133,3 +133,7 @@ This repository is licensed under the **[MIT License](./LICENSE)**.
 ---
 
 **Keywords:** `Java Interview Questions` · `Java 21` · `Virtual Threads` · `Spring Boot 3` · `Java Collections` · `Java Streams` · `Java Multithreading` · `CompletableFuture` · `Java System Design` · `Microservices` · `Core Java` · `Coding Interview` · `Data Structures and Algorithms` · `Hibernate` · `Technical Interview Preparation`
+
+### Additional Deep-Dive Guides
+- [JVM Memory & Garbage Collection Tuning Guide](Java-JVM-Memory-and-GC-Tuning-Guide.md) — Heap, Metaspace, G1GC vs Generational ZGC, and memory leak diagnostics.
+- [JPA, Hibernate & SQL Performance Guide](Java-SQL-JPA-Hibernate-Performance-Guide.md) — N+1 solutions, L1/L2 cache, optimistic/pessimistic locking, and batching.
